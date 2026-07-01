@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0074/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 明覺禪師語錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1996.xml
+    old_id: T47n1996
+hash: sha256:53e7a9a58af45d7956b7849e1d6576c6a3406411198bdc79f05a584731bd415a
