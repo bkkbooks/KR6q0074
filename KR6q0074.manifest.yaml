@@ -22,19 +22,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0074_000.yaml, hash: 'sha256:53e7a9a58af45d7956b7849e1d6576c6a3406411198bdc79f05a584731bd415a'}
-  - {seq: 1, filename: KR6q0074_001.yaml, hash: 'sha256:dd1783236ccc9ecf801ca2bd84c7dc2f0d1ebf48dc4fbd946de100b6570f01a6'}
-  - {seq: 2, filename: KR6q0074_002.yaml, hash: 'sha256:1322dcb3ed4028d427b4c3766fb4d1b7cb436848f577cf3226f14bb4815b157a'}
-  - {seq: 3, filename: KR6q0074_003.yaml, hash: 'sha256:375ea3d33541c3c0f126fbd22a7aaf42c6ca0e5ccbbbc8c0db672b27997b732d'}
-  - {seq: 4, filename: KR6q0074_004.yaml, hash: 'sha256:a91e45a6d7dc94396bbce3e8d000f0eb6c214da07ff59bf5f0022fad03bce35e'}
-  - {seq: 5, filename: KR6q0074_005.yaml, hash: 'sha256:2b9ab76aecb543426e20ea45dc0fb6beb10ea55ad4d216c72f9aad1206ad58aa'}
-  - {seq: 6, filename: KR6q0074_006.yaml, hash: 'sha256:8368adfc48ba12bdbccbe90b2a4d18c791e820f04c6fe99fe577bc621cc54d16'}
+  - {seq: 1, filename: KR6q0074_001.yaml, hash: 'sha256:641610d94192fab418225af21410bac230d5001818bf5cab8f6f956cab256e3b'}
+  - {seq: 2, filename: KR6q0074_002.yaml, hash: 'sha256:1b50ca71df6f504aff13e58122cc5f9dda6ef9622e06882e7176c368ead68b69'}
+  - {seq: 3, filename: KR6q0074_003.yaml, hash: 'sha256:680eb73e70870eebe281542913b514208ae34662ac329201ff3362fc6c236c77'}
+  - {seq: 4, filename: KR6q0074_004.yaml, hash: 'sha256:c6e7e3e4a2b2cebeb91655b87f5f33130d5107819905f017b5f5375a805591d0'}
+  - {seq: 5, filename: KR6q0074_005.yaml, hash: 'sha256:ac88343ff33db885c2c37862930ec6c08fb81dc55a2bb997a85c52c4f0b029fd'}
+  - {seq: 6, filename: KR6q0074_006.yaml, hash: 'sha256:405a31008d96e82dbfad8b5248750c4c8cd1f5dbd7b1aff79cb2fe38407b518a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0074_001.markers.yaml, hash: 'sha256:d9aaad0b18fa95b5a6c40c817c22b993404add650842aa0651119dea564beaa0'}
-  - {seq: 2, role: markers, filename: assets/KR6q0074_002.markers.yaml, hash: 'sha256:ab3677fe6a0fe92c02bd323bfdf96c71101b422f615ae3e317413737c85f0f31'}
-  - {seq: 3, role: markers, filename: assets/KR6q0074_003.markers.yaml, hash: 'sha256:038750f458c1d3bb0a98968d3098b836a642e697e2127d07596bf07bfbc37bdc'}
-  - {seq: 4, role: markers, filename: assets/KR6q0074_004.markers.yaml, hash: 'sha256:5df797e8f04accc4a98e137b48900b4c51836dd69928e179429f51939ad3e17a'}
-  - {seq: 5, role: markers, filename: assets/KR6q0074_005.markers.yaml, hash: 'sha256:d715505e588358897071819001eb8cc879a1afe1ecc344ebdcffdb0a42b06442'}
-  - {seq: 6, role: markers, filename: assets/KR6q0074_006.markers.yaml, hash: 'sha256:0399cb69c68f4db15aacdd8e46f5379ef311ad14f00d423b2fb6e5f77567bbea'}
+  - {seq: 0, role: markers, filename: assets/KR6q0074_000.markers.yaml, hash: 'sha256:efddc01723c48cf0bf611fe180e5945bb9dd9eac6d733c8c503a8fdeb34e3f89'}
+  - {seq: 1, role: markers, filename: assets/KR6q0074_001.markers.yaml, hash: 'sha256:2233ed8c1f2bbd625b2bdae7f2580dafcae402bf2719f37084cf302ab91af364'}
+  - {seq: 2, role: markers, filename: assets/KR6q0074_002.markers.yaml, hash: 'sha256:7cb4d2800fa850b06c76c2f3365c89c70d3ee3668db68fd8786fa3b64dbdf831'}
+  - {seq: 3, role: markers, filename: assets/KR6q0074_003.markers.yaml, hash: 'sha256:a46688a858395df3c7501f1a26cc7674fcef9b2dcf18a3600431716554f2d868'}
+  - {seq: 4, role: markers, filename: assets/KR6q0074_004.markers.yaml, hash: 'sha256:d8dafee79d5af5ff218a02b0955d1d6bc64643679723c17fa0f5a0672ab9d2a8'}
+  - {seq: 5, role: markers, filename: assets/KR6q0074_005.markers.yaml, hash: 'sha256:1731a65588f4752376d63fec1df47086755037150cba4f05eb1d7ac8d224d114'}
+  - {seq: 6, role: markers, filename: assets/KR6q0074_006.markers.yaml, hash: 'sha256:f8c2cc6dc990adf71a93c1d58ec0465d2183d8f49d0755a5761783493fbfea01'}
 table_of_contents:
 - ref:
     seq: 1
@@ -3056,7 +3057,4 @@ table_of_contents:
   label: 明州雪竇山資聖寺
   type: mulu
   level: 1
-hash: sha256:702e6f95d845c550c7d43d488618124342421b97bc8445eed9e4ef1b53a693df
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ceb70387fc724ffb684d7d2e60dc90f167ee3f33fa8beea4ddd13af9c6201084
