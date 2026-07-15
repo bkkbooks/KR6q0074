@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0074/v1
 canonical_location: https://kanripo.org/bkk/KR6q0074/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 明覺禪師語錄
   identifiers:
@@ -22,20 +22,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0074_000.yaml, hash: 'sha256:53e7a9a58af45d7956b7849e1d6576c6a3406411198bdc79f05a584731bd415a'}
-  - {seq: 1, filename: KR6q0074_001.yaml, hash: 'sha256:641610d94192fab418225af21410bac230d5001818bf5cab8f6f956cab256e3b'}
-  - {seq: 2, filename: KR6q0074_002.yaml, hash: 'sha256:1b50ca71df6f504aff13e58122cc5f9dda6ef9622e06882e7176c368ead68b69'}
-  - {seq: 3, filename: KR6q0074_003.yaml, hash: 'sha256:680eb73e70870eebe281542913b514208ae34662ac329201ff3362fc6c236c77'}
-  - {seq: 4, filename: KR6q0074_004.yaml, hash: 'sha256:c6e7e3e4a2b2cebeb91655b87f5f33130d5107819905f017b5f5375a805591d0'}
-  - {seq: 5, filename: KR6q0074_005.yaml, hash: 'sha256:ac88343ff33db885c2c37862930ec6c08fb81dc55a2bb997a85c52c4f0b029fd'}
-  - {seq: 6, filename: KR6q0074_006.yaml, hash: 'sha256:405a31008d96e82dbfad8b5248750c4c8cd1f5dbd7b1aff79cb2fe38407b518a'}
+  - {seq: 1, filename: KR6q0074_001.yaml, hash: 'sha256:3c96262e281c6d902f5b3a55b6140359f4aa0c3924362d73fb6a79848beb110b'}
+  - {seq: 2, filename: KR6q0074_002.yaml, hash: 'sha256:5454defd9cb6893f92a147c6542bddd52a6047c26af499237d20bb525c141276'}
+  - {seq: 3, filename: KR6q0074_003.yaml, hash: 'sha256:d402dd01bccbae8fe51e21b953ac6a2c9e02ecd02592e63348d6b095bad84180'}
+  - {seq: 4, filename: KR6q0074_004.yaml, hash: 'sha256:834ce59ab1eeaadbc23b8d70782a19aab918228149fdeaddca3920efffe67b2c'}
+  - {seq: 5, filename: KR6q0074_005.yaml, hash: 'sha256:510219a20915c174641ae57ad450f934847b5f4ac7149bbc2ad9ab283e9021e8'}
+  - {seq: 6, filename: KR6q0074_006.yaml, hash: 'sha256:6b4fe488054b434271b72a852397254d6f74fe72aea4f3415225ac0f2ca4effd'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0074_000.markers.yaml, hash: 'sha256:efddc01723c48cf0bf611fe180e5945bb9dd9eac6d733c8c503a8fdeb34e3f89'}
-  - {seq: 1, role: markers, filename: assets/KR6q0074_001.markers.yaml, hash: 'sha256:2233ed8c1f2bbd625b2bdae7f2580dafcae402bf2719f37084cf302ab91af364'}
-  - {seq: 2, role: markers, filename: assets/KR6q0074_002.markers.yaml, hash: 'sha256:7cb4d2800fa850b06c76c2f3365c89c70d3ee3668db68fd8786fa3b64dbdf831'}
-  - {seq: 3, role: markers, filename: assets/KR6q0074_003.markers.yaml, hash: 'sha256:a46688a858395df3c7501f1a26cc7674fcef9b2dcf18a3600431716554f2d868'}
-  - {seq: 4, role: markers, filename: assets/KR6q0074_004.markers.yaml, hash: 'sha256:d8dafee79d5af5ff218a02b0955d1d6bc64643679723c17fa0f5a0672ab9d2a8'}
-  - {seq: 5, role: markers, filename: assets/KR6q0074_005.markers.yaml, hash: 'sha256:1731a65588f4752376d63fec1df47086755037150cba4f05eb1d7ac8d224d114'}
-  - {seq: 6, role: markers, filename: assets/KR6q0074_006.markers.yaml, hash: 'sha256:f8c2cc6dc990adf71a93c1d58ec0465d2183d8f49d0755a5761783493fbfea01'}
+  - {seq: 1, role: markers, filename: assets/KR6q0074_001.markers.yaml, hash: 'sha256:20ae99acb4ef6acff30702345c2e19d648a8af3974bf1492fe138f832ffa068e'}
+  - {seq: 2, role: markers, filename: assets/KR6q0074_002.markers.yaml, hash: 'sha256:ce19c1f99bba853eebfce8737488c91d52667010e780df5f8392f60ae6998cbc'}
+  - {seq: 3, role: markers, filename: assets/KR6q0074_003.markers.yaml, hash: 'sha256:38f9d41d95f4b13c59191946f1615e03f1c6ee677802d105690d524059f8f3f6'}
+  - {seq: 4, role: markers, filename: assets/KR6q0074_004.markers.yaml, hash: 'sha256:dddd45aa4d03e2b229cc0bdf88a4d1aa29941376864174ef16a09dce35809813'}
+  - {seq: 5, role: markers, filename: assets/KR6q0074_005.markers.yaml, hash: 'sha256:8958f8f9ddeef5ed4d8df97bbd9ab06dfe9ae4b580161c28f574407d8cf515df'}
+  - {seq: 6, role: markers, filename: assets/KR6q0074_006.markers.yaml, hash: 'sha256:c87338510eb19c097055f18bda71aa1649d15d4d091b365226eea4e3912fd4c4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -3057,4 +3057,7 @@ table_of_contents:
   label: 明州雪竇山資聖寺
   type: mulu
   level: 1
-hash: sha256:ceb70387fc724ffb684d7d2e60dc90f167ee3f33fa8beea4ddd13af9c6201084
+hash: sha256:c258d7e34daa2b8585375c219ac3b5688a3174e4891864627570976bcd8e7f2e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
